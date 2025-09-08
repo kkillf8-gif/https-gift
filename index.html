@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Розыгрыш</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎲 Розыгрыш участников</h1>
+  <table id="participants">
+    <tr><th>№</th><th>Имя</th></tr>
+    <tr><td>1</td><td>@user1</td></tr>
+    <tr><td>2</td><td>@user2</td></tr>
+    <tr><td>3</td><td>@user3</td></tr>
+  </table>
+
+  <button onclick="chooseWinner()">Выбрать победителя</button>
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
